@@ -229,6 +229,7 @@ namespace gta4::game
 	uint32_t hk_addr__weapon_fire_fx_water_test = 0u;
 	uint32_t hk_addr__bullet_update_water_test = 0u;
 
+	uint32_t func_addr__ScriptDrawCorona = 0u;
 	uint32_t func_addr__CDistantLights_Render = 0u;
 	uint32_t func_addr__CDistantLights_RenderOutSpriteBuffer = 0u;
 	uint32_t func_addr__VehicleImposters_RenderNight = 0u;
@@ -845,6 +846,9 @@ namespace gta4::game
 			pWaterDynamicVelocities = (float*)*(DWORD*)(offset + 21);
 			found_pattern_count++;
 		} total_pattern_count++;
+
+		// implementation of the DRAW_CORONA native
+		PATTERN_OFFSET_SIMPLE(func_addr__ScriptDrawCorona, "55 8B EC 83 E4 F0 83 EC 10 F3 0F 10 4D 0C F3 0F 10 45 10 F3 0F 10 55 08 6A 00 6A 00 6A 00 6A 00 51", 0, 0xBD49E0);
 
 		// vehicle imposters (distant lights)
 		PATTERN_OFFSET_SIMPLE(func_addr__CDistantLights_Render, "55 8B EC 83 E4 F0 81 EC ? ? 00 00 F3 0F 10 45 08 F3 0F 59 05 ? ? ? ? 56 57 F3 0F 2C C0 C7 44 24 3C 00 00 00 00", 0, 0xD65650);

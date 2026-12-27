@@ -894,6 +894,13 @@ namespace gta4::menu
 				ImGui::BeginDisabled(!gs->api_distant_cars_enabled.get_as<bool>());
 				compsettings_float_widget("Headlight Emissive Scale", gs->api_distant_cars_emissive_scale, 0.0f, 50.0f, 0.01f);
 				ImGui::EndDisabled();
+
+				ImGui::Spacing(0, 8);
+				compsettings_bool_widget("Lightning Bolts", gs->api_lightning_bolts_enabled);
+				ImGui::BeginDisabled(!gs->api_lightning_bolts_enabled.get_as<bool>());
+				compsettings_float_widget("Bolt Emissive Scale", gs->api_lightning_bolts_emissive_scale, 0.0f, 500.0f, 0.5f);
+				compsettings_float_widget("Bolt Width", gs->api_lightning_bolts_width, 0.1f, 10.0f, 0.01f);
+				ImGui::EndDisabled();
 				ImGui::PopID();
 			});
 

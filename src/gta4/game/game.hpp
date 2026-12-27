@@ -260,6 +260,9 @@ namespace gta4::game
 	extern uint32_t hk_addr__weapon_fire_fx_water_test;      // its call in CWeapon::DoWeaponFireFx (instant hit bullets)
 	extern uint32_t hk_addr__bullet_update_water_test;       // its call in CBulletInfo::Update (bullets in flight)
 
+	// implementation of the DRAW_CORONA native
+	extern uint32_t func_addr__ScriptDrawCorona; // (float x, y, z, size, int type, flare, r, g, b), game thread
+
 	// "vehicle imposters" (-disableimposters): distant street light / aircraft sprites and instanced fake cars, render thread
 	extern uint32_t func_addr__CDistantLights_Render;               // (float night_fade): street light + aircraft sprites
 	extern uint32_t func_addr__CDistantLights_RenderOutSpriteBuffer; // flushes the sprite buffer through grcBegin / grcEnd (also used by CScrollBars)

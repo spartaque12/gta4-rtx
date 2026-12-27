@@ -1939,6 +1939,31 @@ namespace gta4
 			};
 
 			// -----
+			variable api_lightning_bolts_enabled =
+			{
+				"api_lightning_bolts_enabled",
+				("Draw the lightning bolts of script mods (Project Thunder CE) through the Remix API."),
+				"1.8.1",
+				true
+			};
+
+			variable api_lightning_bolts_emissive_scale =
+			{
+				"api_lightning_bolts_emissive_scale",
+				("Emissive intensity of the lightning bolts."),
+				"1.8.1",
+				30.0f
+			};
+
+			variable api_lightning_bolts_width =
+			{
+				"api_lightning_bolts_width",
+				("Width multiplier of the lightning bolts."),
+				"1.8.1",
+				1.0f
+			};
+
+			// -----
 			variable gta_rmptfx_litsprite_alpha_scalar =
 			{
 				"gta_rmptfx_litsprite_alpha_scalar",

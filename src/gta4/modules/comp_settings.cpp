@@ -360,6 +360,9 @@ namespace gta4
 				ASSIGN(api_distant_cars_emissive_scale);
 				ASSIGN(api_distant_lights_size_scale);
 				ASSIGN(api_distant_lights_size_scale_foggy);
+				ASSIGN(api_lightning_bolts_enabled);
+				ASSIGN(api_lightning_bolts_emissive_scale);
+				ASSIGN(api_lightning_bolts_width);
 
 				ASSIGN(gta_rmptfx_litsprite_alpha_scalar);
 				ASSIGN(gta_rmptfx_litsprite_unlit);

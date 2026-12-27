@@ -1,5 +1,6 @@
 #include "std_include.hpp"
 #include "renderer_api.hpp"
+#include "lightning_bolts.hpp"
 
 #include "comp_settings.hpp"
 #include "d3d9ex.hpp"
@@ -5194,6 +5195,7 @@ namespace gta4
 	}
 
 	void renderer_api::on_before_injection() {
+		lightning_bolts::render();
 		retained::flush();
 	}
 

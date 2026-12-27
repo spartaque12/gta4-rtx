@@ -5,6 +5,7 @@
 #include "discord.hpp"
 #include "imgui.hpp"
 #include "free_camera.hpp"
+#include "lightning_bolts.hpp"
 #include "remix_vars.hpp"
 #include "timecycle.hpp"
 #include "water_dynamics.hpp"
@@ -40,6 +41,7 @@ namespace gta4
 		free_camera::on_game_frame();
 		timecycle::capture_on_game_frame();
 		water_dynamics::update();
+		lightning_bolts::on_game_frame();
 
 		// TODO: hack to fix issues with SSS-fixing commit (that makes head mesh invisible)
 		// + latest remix versions also make player char invisible
